@@ -14,9 +14,6 @@ publicly available on Zenodo.
 
 **Dataset DOI:** https://doi.org/10.5281/zenodo.25703048
 
-The dataset contains 12 NetCDF files covering three
-parameterization schemes and four seasons (MAM, JJA,
-SON, and DJF) at a nominal spatial resolution of 4 km.
 
 ## Data citation
 
